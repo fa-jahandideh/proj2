@@ -1,0 +1,30 @@
+D:\mygame\mygame\bin\Debug\net6.0\mygame.exe
+D:\mygame\mygame\bin\Debug\net6.0\mygame.deps.json
+D:\mygame\mygame\bin\Debug\net6.0\mygame.runtimeconfig.json
+D:\mygame\mygame\bin\Debug\net6.0\mygame.dll
+D:\mygame\mygame\bin\Debug\net6.0\mygame.pdb
+D:\mygame\mygame\obj\Debug\net6.0\mygame.csproj.AssemblyReference.cache
+D:\mygame\mygame\obj\Debug\net6.0\mygame.GeneratedMSBuildEditorConfig.editorconfig
+D:\mygame\mygame\obj\Debug\net6.0\mygame.AssemblyInfoInputs.cache
+D:\mygame\mygame\obj\Debug\net6.0\mygame.AssemblyInfo.cs
+D:\mygame\mygame\obj\Debug\net6.0\mygame.csproj.CoreCompileInputs.cache
+D:\mygame\mygame\obj\Debug\net6.0\mygame.dll
+D:\mygame\mygame\obj\Debug\net6.0\refint\mygame.dll
+D:\mygame\mygame\obj\Debug\net6.0\mygame.pdb
+D:\mygame\mygame\obj\Debug\net6.0\mygame.genruntimeconfig.cache
+D:\mygame\mygame\obj\Debug\net6.0\ref\mygame.dll
+D:\پروژه های ویژوال\mygame\mygame\bin\Debug\net6.0\mygame.exe
+D:\پروژه های ویژوال\mygame\mygame\bin\Debug\net6.0\mygame.deps.json
+D:\پروژه های ویژوال\mygame\mygame\bin\Debug\net6.0\mygame.runtimeconfig.json
+D:\پروژه های ویژوال\mygame\mygame\bin\Debug\net6.0\mygame.dll
+D:\پروژه های ویژوال\mygame\mygame\bin\Debug\net6.0\mygame.pdb
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\mygame.csproj.AssemblyReference.cache
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\mygame.GeneratedMSBuildEditorConfig.editorconfig
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\mygame.AssemblyInfoInputs.cache
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\mygame.AssemblyInfo.cs
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\mygame.csproj.CoreCompileInputs.cache
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\mygame.dll
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\refint\mygame.dll
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\mygame.pdb
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\mygame.genruntimeconfig.cache
+D:\پروژه های ویژوال\mygame\mygame\obj\Debug\net6.0\ref\mygame.dll
